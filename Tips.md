@@ -2,4 +2,4 @@
 
 ## Prolific PL2303 serial port support
 
-By default, the WSL 2 kernel does not the enable driver for the PL2303. A new kernel will have to be built with that support. See this [issue](https://github.com/dorssel/usbipd-win/issues/618) for more details.
+By default, the WSL 2 kernel does not the enable driver for the PL2303 USB to serial converter. A new kernel will have to be built with that support. See this [issue](https://github.com/dorssel/usbipd-win/issues/618) for more details.
