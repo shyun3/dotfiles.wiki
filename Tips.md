@@ -9,6 +9,15 @@ A simple way to force the header to be detected as C is to use a special comment
 // clang-format Language: C
 ```
 
+# eget
+
+To upgrade a GitHub binary, enter the dotfiles root directory and run the following:
+```sh
+EGET_CONFIG=scripts/eget.toml eget <author/repo>
+```
+
+The config should already specify `upgrade_only`. The proper target directory is set as well.
+
 # WSL
 
 ## Prolific PL2303 serial port support
