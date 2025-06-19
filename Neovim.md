@@ -1,5 +1,11 @@
 Useful Neovim stuff I keep forgetting about.
 
+# LSP
+
+LSP client configurations can be specified in dedicated Lua files, see [docs](https://neovim.io/doc/user/lsp.html#lsp-config).
+
+An example is available [here](https://github.com/williamboman/nvim-config/tree/mason-v2-example).
+
 # Mappings
 
 ## Normal mode
