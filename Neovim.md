@@ -4,6 +4,7 @@ Useful Neovim stuff I keep forgetting about.
 
 ## At startup
 Listed in order of occurrence.
+* `BufNewFile`: only triggered if file given as argument doesn't exist
 * `BufReadPre`: only triggered if file was specified as argument
 * `FileType`: only triggered if the opened file has a type
 * `BufWinEnter`
