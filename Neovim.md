@@ -13,11 +13,10 @@ Listed in order of occurrence.
 * `VeryLazy`
 * `LspAttach`
 
-Unless otherwise pointed out above, it does not seem worth lazy loading based on events that occur earlier than `UIEnter` since those will be always be triggered.
+Unless otherwise pointed out above, it does not seem worth lazily loading plugins based on events that occur earlier than `UIEnter` since those will be always be triggered.
 
 ## User controlled
 * `CmdlineEnter`: also triggered with searches or `input()` calls
-* `InsertEnter`
 * `ModeChanged`: useful for lazily loading text object plugins
 
 # LSP
