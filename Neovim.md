@@ -1,5 +1,25 @@
 Useful Neovim stuff I keep forgetting about.
 
+# Events
+
+## At startup
+Listed in order of occurrence.
+* `BufReadPre`: only triggered if file was specified as argument
+* `FileType`: only triggered if the opened file has a type
+* `BufWinEnter`
+* `BufEnter`
+* `VimEnter`
+* `UIEnter`
+* `VeryLazy`
+* `LspAttach`
+
+Unless otherwise pointed out above, it does not seem worth lazy loading based on events that occur earlier than `UIEnter` since those will be always be triggered.
+
+## User controlled
+* `CmdlineEnter`: also triggered with searches or `input()` calls
+* `InsertEnter`
+* `ModeChanged`: useful for lazily loading text object plugins
+
 # LSP
 
 LSP client configurations can be specified in dedicated Lua files, see [docs](https://neovim.io/doc/user/lsp.html#lsp-config).
