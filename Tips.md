@@ -9,6 +9,13 @@ A simple way to force the header to be detected as C is to use a special comment
 // clang-format Language: C
 ```
 
+# dotdrop
+
+To ensure install actions are run (such as installation of binaries) even if no dotfile would be installed (due to lack of modifications), add the `--force-actions` flag e.g.
+```sh
+dotdrop -p linux -a
+```
+
 # eget
 
 To upgrade a GitHub binary, enter the dotfiles root directory and run the following:
