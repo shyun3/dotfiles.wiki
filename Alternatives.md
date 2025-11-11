@@ -1,5 +1,11 @@
 This page documents alternative tools, plugins, etc. that were considered for use and the reasons why they were not adopted.
 
+# lazyjj
+
+[Source](https://github.com/Cretezy/lazyjj)
+
+Development team does not seem disciplined with respect to releasing pre-built binaries (see [#170](https://github.com/Cretezy/lazyjj/issues/170)).
+
 # Neovim Plugins
 
 ## inc-rename.nvim
