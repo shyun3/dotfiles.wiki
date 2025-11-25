@@ -1,6 +1,6 @@
 # Jujutsu
 
-[delta](https://dandavison.github.io/delta/) cannot properly render merge conflicts through `jj diff` because the `:git` diff formatter does not produce combined diffs in such cases. See discussion [#4690](https://github.com/jj-vcs/jj/discussions/4690#discussioncomment-14098877).
+[delta](https://dandavison.github.io/delta/) cannot properly render merge conflicts through `jj diff` because the `:git` diff formatter does not produce combined diffs in such cases. See issue [#8133](https://github.com/jj-vcs/jj/issues/8133).
 
 # Pyright
 
