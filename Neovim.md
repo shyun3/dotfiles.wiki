@@ -1,5 +1,9 @@
 Useful Neovim stuff I keep forgetting about.
 
+# Docs
+* [lsp-config](https://neovim.io/doc/user/lsp.html#lsp-config): How LSP configurations are specified and loaded
+* [startup](https://neovim.io/doc/user/starting.html#_initialization): Neovim initialization steps
+
 # Events
 
 ## At startup
@@ -19,12 +23,6 @@ Unless otherwise pointed out above, it does not seem worth lazily loading plugin
 ## User controlled
 * `CmdlineEnter`: also triggered with searches or `input()` calls
 * `ModeChanged`: useful for lazily loading text object plugins
-
-# LSP
-
-LSP client configurations can be specified in dedicated Lua files, see [docs](https://neovim.io/doc/user/lsp.html#lsp-config).
-
-An example is available [here](https://github.com/williamboman/nvim-config/tree/mason-v2-example).
 
 # Mappings
 
