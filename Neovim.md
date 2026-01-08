@@ -24,6 +24,13 @@ Unless otherwise pointed out above, it does not seem worth lazily loading plugin
 * `CmdlineEnter`: also triggered with searches or `input()` calls
 * `ModeChanged`: useful for lazily loading text object plugins
 
+# Highlights
+
+* To start/stop treesitter highlighting, `vim.treesitter.start()` and `vim.treesitter.stop()` can be used
+  * Only applies to current (or specified) buffer
+* To start/stop LSP semantic highlighting, `:LspStart` and `:LspStop` can also be used
+  * These apply to all servers (or a specified one)
+
 # Mappings
 
 ## Normal mode
