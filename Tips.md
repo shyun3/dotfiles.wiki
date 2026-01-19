@@ -29,9 +29,20 @@ EGET_CONFIG=scripts/eget.toml eget <author/repo>
 
 The config should already specify `upgrade_only`. The proper target directory is set as well.
 
-To upgrade all binaries, use `--download-all` e.g.:
+To upgrade all binaries, use `--download-all`, e.g.:
 ```sh
 EGET_CONFIG=scripts/eget.toml eget -D
+```
+
+# SSH
+
+The [ssh-agent](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent) Oh My Zsh plugin is being used to manage multiple identities. Simply update the [identities](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent#identities) style with the desired keys, for example:
+```zsh
+zstyle :omz:plugins:ssh-agent identities id_ed25519 id_ed25519_work
+```
+Make sure to add identities to the SSH config, see [example](https://github.com/shyun3/dotfiles/blob/main/examples/ssh-config). To use the identity with Git, specify the desired host. For example:
+```
+git clone git@github-work:user/repo.git
 ```
 
 # WSL
