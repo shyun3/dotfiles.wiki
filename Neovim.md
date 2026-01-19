@@ -4,6 +4,10 @@ Useful Neovim stuff I keep forgetting about.
 * [lsp-config](https://neovim.io/doc/user/lsp.html#lsp-config): How LSP configurations are specified and loaded
 * [startup](https://neovim.io/doc/user/starting.html#_initialization): Neovim initialization steps
 
+# Environment
+
+* See `$VIMRUNTIME` to access Neovim source files
+
 # Events
 
 ## At startup
