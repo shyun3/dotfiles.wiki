@@ -40,7 +40,7 @@ The [ssh-agent](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent
 ```zsh
 zstyle :omz:plugins:ssh-agent identities id_ed25519 id_ed25519_work
 ```
-Note that this is only needed if multiple identities are being used.
+This can be specified in `~/.zshenv` to keep it machine specific. Note that this is only needed if multiple identities are being used.
 
 Make sure to add non-default identities to the SSH config, see [example](https://github.com/shyun3/dotfiles/blob/main/examples/ssh-config). To use the identity with Git, specify the desired host. For example:
 ```
