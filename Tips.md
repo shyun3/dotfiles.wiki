@@ -36,11 +36,13 @@ EGET_CONFIG=scripts/eget.toml eget -D
 
 # SSH
 
-The [ssh-agent](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent) Oh My Zsh plugin is being used to manage multiple identities. Simply update the [identities](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent#identities) style with the desired keys, for example:
+The [ssh-agent](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent) Oh My Zsh plugin is being used to manage credentials. Simply update the [identities](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent#identities) style with the desired keys, for example:
 ```zsh
 zstyle :omz:plugins:ssh-agent identities id_ed25519 id_ed25519_work
 ```
-Make sure to add identities to the SSH config, see [example](https://github.com/shyun3/dotfiles/blob/main/examples/ssh-config). To use the identity with Git, specify the desired host. For example:
+Note that this is only needed if multiple identities are being used.
+
+Make sure to add non-default identities to the SSH config, see [example](https://github.com/shyun3/dotfiles/blob/main/examples/ssh-config). To use the identity with Git, specify the desired host. For example:
 ```
 git clone git@github-work:user/repo.git
 ```
