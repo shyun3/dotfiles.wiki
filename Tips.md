@@ -25,6 +25,11 @@ EGET_CONFIG=scripts/eget.toml eget <author/repo>
 
 The config should already specify `upgrade_only`. The proper target directory is set as well.
 
+To upgrade all binaries, use `--download-all` e.g.:
+```sh
+EGET_CONFIG=scripts/eget.toml eget -D
+```
+
 # WSL
 
 ## Prolific PL2303 serial port support
