@@ -43,9 +43,7 @@ zstyle :omz:plugins:ssh-agent identities id_ed25519 id_ed25519_work
 This can be specified in `~/.zshenv` to keep it machine specific. Note that this is only needed if multiple identities are being used.
 
 Make sure to add non-default identities to the SSH config, see [example](https://github.com/shyun3/dotfiles/blob/main/examples/ssh-config). To use the identity with Git, specify the desired host. For example:
-```
-git clone git@github-work:user/repo.git
-```
+> git clone git@**github-work**:user/repo.git
 
 # WSL
 
