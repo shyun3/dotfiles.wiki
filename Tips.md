@@ -45,6 +45,17 @@ This can be specified in `~/.zshenv` to keep it machine specific. Note that this
 Make sure to add non-default identities to the SSH config, see [example](https://github.com/shyun3/dotfiles/blob/main/examples/ssh-config). To use the identity with Git, specify the desired host. For example:
 > git clone git@**github-work**:user/repo.git
 
+# Typer
+
+[Homepage](https://typer.tiangolo.com/)
+
+A short option name for help can be added as follows:
+```py
+app = typer.Typer(context_settings={"help_option_names": ["-h", "--help"]})
+```
+
+See also [#201](https://github.com/fastapi/typer/issues/201).
+
 # WSL
 
 ## Prolific PL2303 serial port support
