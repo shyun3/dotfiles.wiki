@@ -6,14 +6,6 @@ This page documents alternative tools, plugins, etc. that were considered for us
 
 Development team does not seem disciplined with respect to releasing pre-built binaries (see [#170](https://github.com/Cretezy/lazyjj/issues/170)).
 
-# Neovim Plugins
-
-## inc-rename.nvim
-
-[Source](https://github.com/smjonas/inc-rename.nvim)
-
-Supports a callback to run after renaming, which can be useful to save all changed files. But operation aborts if no LSP references to the symbol are found, see [#86](https://github.com/smjonas/inc-rename.nvim/issues/86). This is inconvenient since some language servers still allow renaming even if no references are found.
-
 # Ruff
 
 [Ruff](https://docs.astral.sh/ruff/) is an all-in-one Python linter/formatter. It would be nice to replace Pyright, Black, and isort with just one program but there are a few problems:
