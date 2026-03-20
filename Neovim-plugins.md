@@ -16,7 +16,7 @@ As of `7bfd942` (2026-01-12), [command redirection](https://github.com/folke/noi
 
 [Source](https://github.com/Bekaboo/deadcolumn.nvim)
 
-This isn't compatible with [vimade](https://github.com/TaDaa/vimade) (as of 2026-02-12). If vimade fades a window, deadcolumn gets completely broken. The colorcolumn gets shown statically and there doesn't seem to be a way to restore deadcolumn functionality.
+May require some legwork to get working with [vimade](https://github.com/TaDaa/vimade) (as of 2026-02-12). See vimade discussion [#98](https://github.com/TaDaa/vimade/discussions/98).
 
 ## inc-rename.nvim
 
