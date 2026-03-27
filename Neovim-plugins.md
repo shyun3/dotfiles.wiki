@@ -8,7 +8,8 @@ Currently, Gutentags is not configured to automatically generate a tags file. To
 
 ## noice.nvim
 
-As of `7bfd942` (2026-01-12), [command redirection](https://github.com/folke/noice.nvim#%EF%B8%8F-command-redirection) no longer seems to work. See also [#1096](https://github.com/folke/noice.nvim/issues/1096).
+* As of `7bfd942` (2026-01-12), [command redirection](https://github.com/folke/noice.nvim#%EF%B8%8F-command-redirection) no longer seems to work. See also [#1096](https://github.com/folke/noice.nvim/issues/1096).
+* Repeatedly printed messages are dropped, see [comment](https://github.com/folke/noice.nvim/issues/556#issuecomment-2212473489). `vim.notify` can repeat messages though.
 
 # Rejected
 
