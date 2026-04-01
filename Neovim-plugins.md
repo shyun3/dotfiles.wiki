@@ -6,6 +6,10 @@ Notes about Neovim plugins such as known issues, usage, etc.
 
 Currently, Gutentags is not configured to automatically generate a tags file. To enable this, create an appropriate `.gutctags` file in the project root (see [example](https://github.com/shyun3/dotfiles/blob/main/examples/_gutctags)). Then, reload the buffer being edited with `:e` (to trigger the `BufReadPost` event, see [code](https://github.com/ludovicchabant/vim-gutentags/blob/aa47c5e29c37c52176c44e61c780032dfacef3dd/plugin/gutentags.vim#L100)). Finally, run `:GutentagsUpdate!`.
 
+## lazy.nvim
+
+* Plugin is only loaded before a build if the command is `:....`, see [comment](https://github.com/folke/lazy.nvim/discussions/1650#discussioncomment-10092388)
+
 ## noice.nvim
 
 * Repeatedly printed messages are dropped, see [comment](https://github.com/folke/noice.nvim/issues/556#issuecomment-2212473489). `vim.notify` can repeat messages though.
