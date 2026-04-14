@@ -4,6 +4,8 @@ This page documents alternative tools, plugins, etc. that were considered for us
 
 [Source](https://github.com/Cretezy/lazyjj)
 
+Much less functionality than `jjui`.
+
 Development team does not seem disciplined with respect to releasing pre-built binaries (see [#170](https://github.com/Cretezy/lazyjj/issues/170)).
 
 # Ruff
