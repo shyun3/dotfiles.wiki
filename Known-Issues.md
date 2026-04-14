@@ -1,15 +1,3 @@
-# Jujutsu
-
-[delta](https://dandavison.github.io/delta/) cannot properly render merge conflicts through `jj diff` because the `:git` diff formatter does not produce combined diffs in such cases. See issue [#8133](https://github.com/jj-vcs/jj/issues/8133).
-
-# Jujutsu UI
-
-[Homepage](https://idursun.github.io/jjui/)
-
-As of 0.9.10:
-* No key binding for locate previous match, see [#497](https://github.com/idursun/jjui/issues/497)
-* Preview window doesn't update when searching, see [#498](https://github.com/idursun/jjui/issues/498)
-
 # Pyright
 
 ## Unused function arguments
