@@ -20,20 +20,6 @@ To ensure install actions are run (such as installation of binaries) even if no 
 dotdrop -p linux -a
 ```
 
-# eget
-
-To upgrade a GitHub binary, enter the dotfiles root directory and run the following:
-```sh
-EGET_CONFIG=scripts/eget.toml eget <author/repo>
-```
-
-The config should already specify `upgrade_only`. The proper target directory is set as well.
-
-To upgrade all binaries, use `--download-all`, e.g.:
-```sh
-EGET_CONFIG=scripts/eget.toml eget -D
-```
-
 # SSH
 
 The [ssh-agent](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent) Oh My Zsh plugin is being used to manage credentials. Simply update the [identities](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent#identities) style with the desired keys, for example:
