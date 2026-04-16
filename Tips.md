@@ -20,6 +20,13 @@ To ensure install actions are run (such as installation of binaries) even if no 
 dotdrop -p linux -a
 ```
 
+# mise-en-place
+
+The global lockfile is not updated by default, see PR [#8707](https://github.com/jdx/mise/pull/8707). Pass the `--global` or `-g` flag to explicitly update it:
+```sh
+mise lock -g
+```
+
 # SSH
 
 The [ssh-agent](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent) Oh My Zsh plugin is being used to manage credentials. Simply update the [identities](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent#identities) style with the desired keys, for example:
