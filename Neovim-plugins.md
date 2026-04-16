@@ -14,6 +14,10 @@ Currently, Gutentags is not configured to automatically generate a tags file. To
 
 * Repeatedly printed messages are dropped, see [comment](https://github.com/folke/noice.nvim/issues/556#issuecomment-2212473489). `vim.notify` can repeat messages though.
 
+## projectionist.vim
+
+* To activate projectionist functionality, create an appropriate `.projections.json` file, then run `:filetype detect` on the buffer of interest (to trigger the `FileType` event, see [code](https://github.com/tpope/vim-projectionist/blob/5ff7bf79a6ef741036d2038a226bcb5f8b1cd296/plugin/projectionist.vim#L139-L144)).
+
 # Rejected
 
 ## deadcolumn.nvim
