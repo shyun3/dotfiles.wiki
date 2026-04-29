@@ -46,7 +46,7 @@ Unless otherwise pointed out above, it does not seem worth lazily loading plugin
 * `Q`: Repeats the last recorded register (not necessarily the last executed register)
 
 ### Tabs
-* `g<Tab`: Go to last accessed tab
+* `g<Tab>`: Go to last accessed tab
 
 ### Windows
 * `<C-w><C-v>`: Split current window vertically
