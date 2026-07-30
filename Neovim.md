@@ -33,7 +33,14 @@ Unless otherwise pointed out above, it does not seem worth lazily loading plugin
 * To start/stop treesitter highlighting, `vim.treesitter.start()` and `vim.treesitter.stop()` can be used
   * Only applies to current (or specified) buffer
 * To start/stop LSP semantic highlighting, `vim.lsp.semantic_tokens.enable()` can also be used
-  * These apply to all servers (or a specified one)
+* To disable semantic highlighting for a particular LSP server, update the client configuration:
+  ```lua
+  vim.lsp.config('server', {
+    on_attach = function(client)
+      client.server_capabilities.semanticTokensProvider = nil
+    end,
+  })
+  ```
 
 # Mappings
 
