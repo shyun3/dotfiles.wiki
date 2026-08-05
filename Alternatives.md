@@ -1,11 +1,5 @@
 This page documents alternative tools, plugins, etc. that were considered for use and the reasons why they were not adopted.
 
-# lazyjj
-
-[Source](https://github.com/Cretezy/lazyjj)
-
-Seems dead.
-
 # Ruff
 
 [Ruff](https://docs.astral.sh/ruff/) is an all-in-one Python linter/formatter. It would be nice to replace Black and isort with just one program but there are a few problems:
