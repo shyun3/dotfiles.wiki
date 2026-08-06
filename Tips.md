@@ -13,7 +13,7 @@ A simple way to force the header to be detected as C is to use a special comment
 
 To ensure install actions are run (such as installation of binaries) even if no dotfile would be installed (due to lack of modifications), add the `--force-actions` flag e.g.
 ```sh
-dotdrop -p linux -a
+dotdrop -p windows -a
 ```
 
 # SSH
