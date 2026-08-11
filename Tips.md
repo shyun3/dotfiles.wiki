@@ -58,3 +58,4 @@ By default, the WSL 2 kernel does not enable the driver for the PL2303 USB to se
 
 * Place machine-specific settings in `~/.zshenv`, e.g. `$path=(/path/to/dir $path)`
 * To check the completion handler for a command, examine `$_comps` e.g. `echo $_comps[fd]`
+* Oh My Zsh defines functions `clipcopy` and `clippaste` for cross-platform clipboard operations, see [code](https://github.com/ohmyzsh/ohmyzsh/blob/master/lib/clipboard.zsh)
