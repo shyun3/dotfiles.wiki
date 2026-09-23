@@ -48,12 +48,6 @@ See also [#201](https://github.com/fastapi/typer/issues/201).
 
 # WSL
 
-* If Windows applications cannot be called from WSL, try entering the following:
-  ```sh
-  sudo systemctl mask systemd-binfmt.service
-  ```
-  Taken from this [comment](https://github.com/microsoft/WSL/issues/8843#issuecomment-1624028222). More details can be found in issue [#8843](https://github.com/microsoft/WSL/issues/8843).
-
 ## Prolific PL2303 serial port support
 
 By default, the WSL 2 kernel does not enable the driver for the PL2303 USB to serial converter. A new kernel will have to be built with that support. See this [issue](https://github.com/dorssel/usbipd-win/issues/618) for more details.
