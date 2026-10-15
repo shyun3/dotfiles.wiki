@@ -9,13 +9,6 @@ A simple way to force the header to be detected as C is to use a special comment
 // clang-format Language: C
 ```
 
-# dotdrop
-
-To ensure install actions are run (such as installation of binaries) even if no dotfile would be installed (due to lack of modifications), add the `--force-actions` flag e.g.
-```sh
-dotdrop -p windows -a
-```
-
 # mise
 
 Place machine-specific `PATH` entries in a local configuration, e.g. *~/.config/mise/config.local.toml*. See [env._.path](https://mise.jdx.dev/environments/) for more details.
