@@ -1,5 +1,13 @@
 Known issues that either have no workaround or do not currently have one applied.
 
+# Libraries
+
+## Treesitter
+
+### Meson parser
+
+* `#` parsed as error unless character comes afterward: [#71](https://github.com/tree-sitter-grammars/tree-sitter-meson/issues/71)
+
 # Neovim plugins
 
 ## conform
