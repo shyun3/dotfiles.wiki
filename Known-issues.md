@@ -34,9 +34,6 @@ Known issues that either have no workaround or do not currently have one applied
 ## clangd
 * Inserts C++ headers in C files: [#2246](https://redirect.github.com/clangd/clangd/issues/2246)
 
-## eza
-* `tree` is much faster than using `eza --tree`: [#830](https://redirect.github.com/eza-community/eza/issues/830)
-
 ## jj
 * `delta` cannot properly render merge conflicts through `jj diff` because the `:git` diff formatter does not produce combined diffs in such cases: [#8133](https://redirect.github.com/jj-vcs/jj/issues/8133)
 
