@@ -43,9 +43,6 @@ Known issues that either have no workaround or do not currently have one applied
 ## LuaLS
 * Autocompletion of parameter may overwrite entire previous contents: [#3273](https://redirect.github.com/LuaLS/lua-language-server/issues/3273)
 
-## ruff
-* Black's improved string processing not supported: [#6936](https://redirect.github.com/astral-sh/ruff/issues/6936)
-
 ## ty
 * Enum member semantic tokens not implemented: [#3357](https://redirect.github.com/astral-sh/ty/issues/3357)
 * LSP emits hint diagnostics for unused method parameters, even with `@override`: [#3341](https://redirect.github.com/astral-sh/ty/issues/3341)
