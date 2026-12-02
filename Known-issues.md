@@ -7,6 +7,7 @@ Known issues that either have no workaround or do not currently have one applied
 ### Meson parser
 
 * `#` parsed as error unless character comes afterward: [#71](https://github.com/tree-sitter-grammars/tree-sitter-meson/issues/71)
+  * Fixed but not yet included in **nvim-treesitter**
 
 # Neovim plugins
 
