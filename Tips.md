@@ -24,6 +24,10 @@ This can be specified in `~/.zshenv` to keep it machine specific. Note that this
 Make sure to add non-default identities to the SSH config, see [example](https://github.com/shyun3/dotfiles/blob/main/examples/ssh-config). To use the identity with Git, specify the desired host. For example:
 > git clone git@**github-work**:user/repo.git
 
+# Tombi
+
+Tombi can automatically apply a JSON schema from the [Schema Store](https://www.schemastore.org/), see [docs](https://tombi-toml.github.io/tombi/main/docs/json-schema/#schema-priority). For file patterns found in the [catalog](https://www.schemastore.org/api/json/catalog.json), a schema will be applied without an explicit directive.
+
 # Typer
 
 [Homepage](https://typer.tiangolo.com/)
