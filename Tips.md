@@ -2,8 +2,6 @@
 
 ## Typer
 
-[Homepage](https://typer.tiangolo.com/)
-
 A short option name for help can be added as follows:
 ```py
 app = typer.Typer(context_settings={"help_option_names": ["-h", "--help"]})
