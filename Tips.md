@@ -52,6 +52,7 @@ By default, the WSL 2 kernel does not enable the driver for the PL2303 USB to se
 # Zsh
 
 * Place machine-specific settings in `~/.zshenv`
+* Use `run-help <command>` to get help for Zsh commands. See also `man zshbuiltins`.
 * To check the completion handler for a command, examine `$_comps` e.g. `echo $_comps[fd]`
   * To locate the directory of the command's completion file, use `whence -v $_comps[cmd-name]`
   * To reveal the definition of the completion function, use `functions $_comps[cmd-name]`
