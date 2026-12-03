@@ -1,23 +1,6 @@
-# ClangFormat
+# Libraries
 
-## C headers
-
-Attempting to format a C header (extension *.h*) may result in an error such as `Formatter 'clang-format' error: Configuration file(s) do(es) not support C++` if the `Language` option was set to `C`. This is likely because `clang-format` detects C headers as C++ files.
-
-A simple way to force the header to be detected as C is to use a special comment before the first non-comment line (as noted in the documentation for the `Language` option):
-```c
-// clang-format Language: C
-```
-
-# mise
-
-Place machine-specific `PATH` entries in a local configuration, e.g. *~/.config/mise/config.local.toml*. See [env._.path](https://mise.jdx.dev/environments/) for more details.
-
-# Tombi
-
-Tombi can automatically apply a JSON schema from the [Schema Store](https://www.schemastore.org/), see [docs](https://tombi-toml.github.io/tombi/main/docs/json-schema/#schema-priority). For file patterns found in the [catalog](https://www.schemastore.org/api/json/catalog.json), a schema will be applied without an explicit directive.
-
-# Typer
+## Typer
 
 [Homepage](https://typer.tiangolo.com/)
 
@@ -28,13 +11,30 @@ app = typer.Typer(context_settings={"help_option_names": ["-h", "--help"]})
 
 See also [#201](https://github.com/fastapi/typer/issues/201).
 
+# Tools
+
+## ClangFormat
+
+Attempting to format a C header (extension *.h*) may result in an error such as `Formatter 'clang-format' error: Configuration file(s) do(es) not support C++` if the `Language` option was set to `C`. This is likely because `clang-format` detects C headers as C++ files.
+
+A simple way to force the header to be detected as C is to use a special comment before the first non-comment line (as noted in the documentation for the `Language` option):
+```c
+// clang-format Language: C
+```
+
+## mise
+
+Place machine-specific `PATH` entries in a local configuration, e.g. *~/.config/mise/config.local.toml*. See [env._.path](https://mise.jdx.dev/environments/) for more details.
+
+## Tombi
+
+Tombi can automatically apply a JSON schema from the [Schema Store](https://www.schemastore.org/), see [docs](https://tombi-toml.github.io/tombi/main/docs/json-schema/#schema-priority). For file patterns found in the [catalog](https://www.schemastore.org/api/json/catalog.json), a schema will be applied without an explicit directive.
+
 # Windows Terminal
 
 * To regenerate dynamic profiles that have been deleted, remove `$Env:LocalAppData\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\state.json`
 
 # WSL
-
-## Prolific PL2303 serial port support
 
 By default, the WSL 2 kernel does not enable the driver for the PL2303 USB to serial converter. A new kernel will have to be built with that support. See this [issue](https://github.com/dorssel/usbipd-win/issues/618) for more details.
 
