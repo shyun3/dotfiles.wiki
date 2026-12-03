@@ -13,17 +13,6 @@ A simple way to force the header to be detected as C is to use a special comment
 
 Place machine-specific `PATH` entries in a local configuration, e.g. *~/.config/mise/config.local.toml*. See [env._.path](https://mise.jdx.dev/environments/) for more details.
 
-# SSH
-
-The [ssh-agent](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent) Oh My Zsh plugin is being used to manage credentials. Simply update the [identities](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent#identities) style with the desired keys, for example:
-```zsh
-zstyle :omz:plugins:ssh-agent identities id_ed25519 id_ed25519_work
-```
-This can be specified in `~/.zshenv` to keep it machine specific. Note that this is only needed if multiple identities are being used.
-
-Make sure to add non-default identities to the SSH config, see [example](https://github.com/shyun3/dotfiles/blob/main/examples/ssh-config). To use the identity with Git, specify the desired host. For example:
-> git clone git@**github-work**:user/repo.git
-
 # Tombi
 
 Tombi can automatically apply a JSON schema from the [Schema Store](https://www.schemastore.org/), see [docs](https://tombi-toml.github.io/tombi/main/docs/json-schema/#schema-priority). For file patterns found in the [catalog](https://www.schemastore.org/api/json/catalog.json), a schema will be applied without an explicit directive.
@@ -57,3 +46,14 @@ By default, the WSL 2 kernel does not enable the driver for the PL2303 USB to se
   * To locate the directory of the command's completion file, use `whence -v $_comps[cmd-name]`
   * To reveal the definition of the completion function, use `functions $_comps[cmd-name]`
 * Oh My Zsh defines functions `clipcopy` and `clippaste` for cross-platform clipboard operations, see [code](https://github.com/ohmyzsh/ohmyzsh/blob/master/lib/clipboard.zsh)
+
+## SSH
+
+The [ssh-agent](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent) Oh My Zsh plugin is being used to manage credentials. Simply update the [identities](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent#identities) style with the desired keys, for example:
+```zsh
+zstyle :omz:plugins:ssh-agent identities id_ed25519 id_ed25519_work
+```
+This can be specified in `~/.zshenv` to keep it machine specific. Note that this is only needed if multiple identities are being used.
+
+Make sure to add non-default identities to the SSH config, see [example](https://github.com/shyun3/dotfiles/blob/main/examples/ssh-config). To use the identity with Git, specify the desired host. For example:
+> git clone git@**github-work**:user/repo.git
