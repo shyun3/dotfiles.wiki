@@ -11,9 +11,6 @@ Known issues that either have no workaround or do not currently have one applied
 ## tree-sitter-jjdescription
 * Last line of `jjdescription` buffer is not shown as comment: [#8](https://redirect.github.com/ribru17/tree-sitter-jjdescription/issues/8)
 
-## types.yazi
-* Definitions are incomplete: [#172](https://redirect.github.com/yazi-rs/plugins/issues/172)
-
 ## vim-doge
 * Doesn't support Python 3.12 generic type parameter syntax: [#675](https://redirect.github.com/kkoomen/vim-doge/issues/675)
   * Docstring generation doesn't work on any classes/functions that come after a generic function defined this way
@@ -35,3 +32,6 @@ Known issues that either have no workaround or do not currently have one applied
 ## ty
 * Enum member semantic tokens not implemented: [#3357](https://redirect.github.com/astral-sh/ty/issues/3357)
 * LSP emits hint diagnostics for unused method parameters, even with `@override`: [#3341](https://redirect.github.com/astral-sh/ty/issues/3341)
+
+## types.yazi
+* Definitions are incomplete: [#172](https://redirect.github.com/yazi-rs/plugins/issues/172)
