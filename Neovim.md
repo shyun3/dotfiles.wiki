@@ -10,6 +10,8 @@ Useful Neovim stuff I keep forgetting about.
 
 # Events
 
+For autocommands.
+
 ## At startup
 Listed in order of occurrence.
 * `BufNewFile`: only triggered if file given as argument doesn't exist
@@ -48,9 +50,6 @@ Unless otherwise pointed out above, it does not seem worth lazily loading plugin
 
 ### Miscellaneous
 * `g<C-g>`: Display word count (among other info)
-
-### Registers
-* `Q`: Repeats the last recorded register (not necessarily the last executed register)
 
 ### Tabs
 * `g<Tab>`: Go to last accessed tab
