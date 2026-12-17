@@ -37,3 +37,12 @@ Supports a callback to run after renaming, which can be useful to save all chang
 [Source](https://github.com/m4xshen/smartcolumn.nvim)
 
 This only shows the colorcolumn when the current line (or visible line in the window, etc.) exceeds the colorcolumn setting. It would be ideal to only show the colorcolumn in insert mode, but this plugin doesn't seem to support a straightforward way to do this.
+
+## trouble.nvim
+
+[Source](https://github.com/folke/trouble.nvim)
+
+Creates new windows with fancy tree views for diagnostics, quickfix, etc. Some issues though:
+
+* No mapping for skip to next file, see [#516](https://github.com/folke/trouble.nvim/issues/516)
+* Doesn't integrate well with built-in quickfix functionality. For example, hitting `]q` while a Trouble quickfix window is open may cause the plugin to crash
