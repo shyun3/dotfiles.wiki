@@ -1,5 +1,15 @@
 Known issues that either have no workaround or do not currently have one applied.
 
+# Libraries
+
+## Tree-sitter
+
+### tree-sitter-gitignore
+* Inline comments are highlighted even though they are invalid: [#3](https://github.com/shunsambongi/tree-sitter-gitignore/issues/3)
+
+### tree-sitter-jjdescription
+* Last line of `jjdescription` buffer is not shown as comment: [#8](https://redirect.github.com/ribru17/tree-sitter-jjdescription/issues/8)
+
 # Neovim plugins
 
 ## conform
@@ -7,9 +17,6 @@ Known issues that either have no workaround or do not currently have one applied
 
 ## noice
 * Command redirection not working: [#1096](https://redirect.github.com/folke/noice.nvim/issues/1096)
-
-## tree-sitter-jjdescription
-* Last line of `jjdescription` buffer is not shown as comment: [#8](https://redirect.github.com/ribru17/tree-sitter-jjdescription/issues/8)
 
 ## vim-doge
 * Doesn't support Python 3.12 generic type parameter syntax: [#675](https://redirect.github.com/kkoomen/vim-doge/issues/675)
