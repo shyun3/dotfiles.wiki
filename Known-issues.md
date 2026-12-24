@@ -12,9 +12,6 @@ Known issues that either have no workaround or do not currently have one applied
 
 # Neovim plugins
 
-## conform
-* `:ConformInfo` may list LSP servers that have been filtered out: [#877](https://redirect.github.com/stevearc/conform.nvim/issues/877)
-
 ## noice
 * Command redirection not working: [#1096](https://redirect.github.com/folke/noice.nvim/issues/1096)
 
